@@ -7,11 +7,11 @@ Engineer at [Desk One](https://desk.one). Adjunct professor of AI engineering at
 ## Selected work
 
 - [algorithmacy-lab](https://github.com/rogerSuperBuilderAlpha/algorithmacy-lab) — Open computational lab applying exact IIT-4.0 Φ, via PyPhi, to organizational coordination. [DOI 10.5281/zenodo.25382526](https://doi.org/10.5281/zenodo.25382526)
+- [pyphi](https://github.com/rogerSuperBuilderAlpha/pyphi) — Fork and upstream contributions to PyPhi (Integrated Information Theory 4.0 in Python).
 - [cursor-boston](https://github.com/rogerSuperBuilderAlpha/cursor-boston) — Hub for Boston's AI-powered development community. [cursorboston.com](https://www.cursorboston.com)
 - [hult-cohort-program](https://github.com/rogerSuperBuilderAlpha/hult-cohort-program) — Open-source curriculum and platform for the Hult Cohort Developer Program.
-- [ludwitt-openclaw](https://github.com/rogerSuperBuilderAlpha/ludwitt-openclaw) — Open-source adaptive learning platform, with AI agent access via OpenClaw.
 - [algorithmacy-conference](https://github.com/rogerSuperBuilderAlpha/algorithmacy-conference) — Call for papers and submission intake for the Algorithmacy Conference. [algorithmacy.org](https://algorithmacy.org)
-- [new-atp](https://github.com/rogerSuperBuilderAlpha/new-atp) — Prototype for TTB-style alcohol label verification. [Demo](https://new-atp.vercel.app)
+- [pitch-rise-verification](https://github.com/rogerSuperBuilderAlpha/pitch-rise-verification) — Pitch Rise student check that Cursor and Git/GitHub are set up, submitted by pull request.
 - [csc-0101-homework](https://github.com/rogerSuperBuilderAlpha/csc-0101-homework) — Starter files for CSC-0101 Algorithms & Data Structures, Hult, Spring 2027.
 
 ## Elsewhere
