@@ -14,9 +14,16 @@ Engineer at [Desk One](https://desk.one). Adjunct professor of AI engineering at
 - [pitch-rise-verification](https://github.com/rogerSuperBuilderAlpha/pitch-rise-verification) — Pitch Rise student check that Cursor and Git/GitHub are set up, submitted by pull request.
 - [csc-0101-homework](https://github.com/rogerSuperBuilderAlpha/csc-0101-homework) — Starter files for CSC-0101 Algorithms & Data Structures, Hult, Spring 2027.
 
+## How I work with AI agents
+
+I own the architecture and the spec. Agents implement against that brief, in narrow diffs I can review.
+Every change goes through automated tests, typecheck, CodeQL, and security gates.
+I still verify the result myself before merge.
+
 ## Elsewhere
 
 - Site: [roger.is-a.dev](https://roger.is-a.dev)
 - Writing: [regorhunt.substack.com](https://regorhunt.substack.com)
 - LinkedIn: [in/rogerjgs404040](https://www.linkedin.com/in/rogerjgs404040/)
 - X: [@roger_jgs404040](https://x.com/roger_jgs404040)
+- ORCID: [0009-0000-7262-1779](https://orcid.org/0009-0000-7262-1779)
